@@ -220,10 +220,7 @@ function updateStatusFakeIp() {
 } /* 4. Khởi tạo 3D Coverflow Carousel*/
 var cards = Array.from(document.querySelectorAll(".coverflow-card"));
 var totalCards = cards.length;
-var activeIndex = Math.min(
-  3,
-  Math.floor(totalCards / 2),
-); /* Ưu tiên card giữa*/
+var activeIndex = totalCards > 5 ? 5 : Math.floor(totalCards / 2);
 var autoSwipeInterval = 3;
 var isAutoSwipe = true;
 var swipeTimer = null;
